@@ -26,6 +26,9 @@
 **UserFlows**
 
 
+[Link to phone userflow](https://github.com/OptiCorp/inventory-app/wiki/Userflow%E2%80%90Phone)
+
+[Link to destop userflow](https://github.com/OptiCorp/inventory-app/wiki/Userflow%E2%80%90Destop)
 
 
 
