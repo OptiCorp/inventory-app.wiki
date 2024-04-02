@@ -15,7 +15,7 @@
  [Click here to go to see images][1]
 
 
-[1]: 
+[1]: https://github.com/OptiCorp/inventory-app/wiki/Images
 
   
 
