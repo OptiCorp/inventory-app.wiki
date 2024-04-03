@@ -25,7 +25,7 @@
 -----------------------
 
 
-* Item info
+###  Item info
 <div style="display: flex; flex-direction: row; align: center; " >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/b477eda0-e3a3-4890-a7d4-0a8ab56391af"  width="400px" height="100%"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/ee95c26e-3169-49d7-bdad-8701bec8450b" width="400px" height="100%"   >
@@ -36,7 +36,7 @@
 
 
 
-* Add items
+###  Add items
 <div style="display: flex; flex-direction: row; align: center; " >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/47bf443f-5b7d-4d66-b0b9-b33af1d14282"  width="400px" height="100%"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/f9d3b332-3395-4bde-a3a7-52039e899a02" width="400px" height="100%"   >
@@ -46,4 +46,13 @@
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/d9a89bc9-ccc8-4f34-9516-91ef22fdd2b8" width="400px" height="100%"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/0c11be13-5262-4300-97f2-a18183699f17" width="400px" height="100%"   >
 </div>
+-----------------------
 
+
+### Item lists
+<div style="display: flex; flex-direction: row; align: center; " >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/b6d20810-b2fb-4ba7-9146-55e5b72c6b65"  width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/6e3780e6-b657-4cf8-bd8f-c41513457e42" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/539a23dd-b6bc-4670-af99-99a3643c8950" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/3ef4d534-3110-45bc-a66f-831df61c52bf" width="400px" height="100%"   >
+</div>
