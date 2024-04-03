@@ -1,17 +1,24 @@
 # Screenshots taken of the app 
 
-## Phone
 
+## Overview
 
-![Overview-Leader](https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/384085e0-ea3f-4d19-b72c-80a823f84d6d)
+![Frame 23](https://github.com/OptiCorp/inventory-app/assets/112854862/a79e638f-e2af-4411-9924-43e471641673)
 
 
 -------------------------------
 
+## Components
+
+![Frame 22](https://github.com/OptiCorp/inventory-app/assets/112854862/c0a5e483-0104-4f78-98db-6b6d2824fc5f)
+
+
+## Phone
+
 * main dashboard
 <div style="display: flex; flex-direction: row; align: center; " >
-<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/fe45b5ad-9a16-409d-9ef1-b7da89aea68c"  width="400px" height="100%"   >
-<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/f6b72a09-5ca9-4fe9-8e7b-b4eaec0ba3d3" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/39a9a90c-958c-4067-8cf8-5a9b6edea46b"  width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/35d2bc50-d9c6-4e9f-8a9a-8628ef30e233" width="400px" height="100%"   >
 </div>
 
 -----------------------
