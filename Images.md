@@ -15,7 +15,7 @@
 
 ## Phone
 
-* Main dashboard and search function
+### Main dashboard and search function
 <div style="display: flex; flex-direction: row; align: center; " >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/39a9a90c-958c-4067-8cf8-5a9b6edea46b"  width="400px" height="100%"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/35d2bc50-d9c6-4e9f-8a9a-8628ef30e233" width="400px" height="100%"   >
