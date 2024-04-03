@@ -15,10 +15,35 @@
 
 ## Phone
 
-* main dashboard
+* Main dashboard and search function
 <div style="display: flex; flex-direction: row; align: center; " >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/39a9a90c-958c-4067-8cf8-5a9b6edea46b"  width="400px" height="100%"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/35d2bc50-d9c6-4e9f-8a9a-8628ef30e233" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/2292780f-d62c-480a-b2db-b4d308e3f269" width="400px" height="100%"   >
 </div>
 
 -----------------------
+
+
+* Item info
+<div style="display: flex; flex-direction: row; align: center; " >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/b477eda0-e3a3-4890-a7d4-0a8ab56391af"  width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/ee95c26e-3169-49d7-bdad-8701bec8450b" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/94f49f10-b258-4692-a4f2-feab48f2c3c8" width="400px" height="100%"   >
+</div>
+-----------------------
+
+
+
+
+* Add items
+<div style="display: flex; flex-direction: row; align: center; " >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/47bf443f-5b7d-4d66-b0b9-b33af1d14282"  width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/f9d3b332-3395-4bde-a3a7-52039e899a02" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/b5431ff6-3ec9-4f55-bc1e-8b3dfaac8b51" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/e6c6aa6f-5b3e-45bf-8bce-40ab112cf037"  width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/a3d32360-7549-4070-bd5b-f37d3a54e020" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/d9a89bc9-ccc8-4f34-9516-91ef22fdd2b8" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/0c11be13-5262-4300-97f2-a18183699f17" width="400px" height="100%"   >
+</div>
+
