@@ -1,6 +1,9 @@
 # Screenshots taken of the app 
 
 
+
+
+
 ## Overview
 
 ![Frame 23](https://github.com/OptiCorp/inventory-app/assets/112854862/a79e638f-e2af-4411-9924-43e471641673)
@@ -9,9 +12,9 @@
 -------------------------------
 
 ## Components
+> ##  [Link to Figma file](https://www.figma.com/file/vDlmpJEz7xcY0XYIpIPAqp/DEPRECATED-Notification%2FInventory?type=design&node-id=0%3A1&mode=design&t=irpYSTiKYM4K9clx-1) 
 
-![Frame 22](https://github.com/OptiCorp/inventory-app/assets/112854862/c0a5e483-0104-4f78-98db-6b6d2824fc5f)
-
+ ![Frame 22](https://github.com/OptiCorp/inventory-app/assets/112854862/c0a5e483-0104-4f78-98db-6b6d2824fc5f)
 
 ## Phone
 
