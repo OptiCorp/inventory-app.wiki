@@ -118,3 +118,31 @@ with no temple:
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/bc1f3112-054c-4ad3-a1ee-24abb1ebb603"  width="auto" height="auto"   >
 
 </div>
+-----------------------
+
+
+###  Item list
+<div style="display: flex; flex-direction: row; align: center; " > 
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/33a5a11b-eab3-4c9b-bc77-6f3b8b10a2d9"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/7b5b7538-4645-4895-9647-77fd1c8b5158"  width="auto" height="auto"   >
+</div>
+<div style="display: flex; flex-direction: column; align: center; " >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/46f34d22-275c-4156-ac19-da192759280a"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/ff54c426-27df-4587-a0d3-0138e89dba55"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/817ecb2a-6838-49b3-9668-048a19c3e8c1"  width="auto" height="auto"   >
+
+</div>
+
+-----------------------
+
+
+
+###  Admin
+
+<div style="display: flex; flex-direction: column; align: center; " >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/97f6baee-e9d8-4a8d-b6c5-0c06dc77b84b"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/4aa4dbef-d734-42ac-af88-70df044818d4"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/64a2a57b-1e61-4065-9f0e-31475a5013ab"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/aaa5c34b-5a23-4a0b-8048-c9c70382c6ba"  width="auto" height="auto"   >
+</div>
+
