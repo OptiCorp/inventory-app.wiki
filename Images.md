@@ -59,6 +59,7 @@
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/539a23dd-b6bc-4670-af99-99a3643c8950" width="400px" height="100%"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/3ef4d534-3110-45bc-a66f-831df61c52bf" width="400px" height="100%"   >
 </div>
+-----------------------
 
 
 ### Admin
@@ -71,3 +72,8 @@
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/bb4f8195-8f46-44c3-a47b-44492bbbf78c" width="400px" height="100%"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/b43a5424-96c3-4559-bfa4-a406a6f13394" width="400px" height="100%"   >
 </div>
+
+
+-----------------------
+
+## Destop
