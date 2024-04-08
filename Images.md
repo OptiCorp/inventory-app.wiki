@@ -108,10 +108,8 @@
 ### Add items
 <div style="display: flex; flex-direction: column; align: center; " >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/685a0821-1521-4414-9d16-d36854334e25"  width="auto" height="auto"   >
-
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/e1072310-302c-4a74-be35-920aaa79521f"  width="auto" height="auto"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/1d038c47-b03a-42f2-b40a-8639fbc02a4e"  width="auto" height="auto"   >
-<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/e1072310-302c-4a74-be35-920aaa79521f"  width="auto" height="auto"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/e29156c8-0b96-4713-aa5e-598a00b82692"  width="auto" height="auto"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/bc536596-9931-4775-9d30-3fd2651557e0"  width="auto" height="auto"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/6c6af0ab-d872-4441-894a-22a6359f5615"  width="auto" height="auto"   >
