@@ -77,3 +77,46 @@
 -----------------------
 
 ## Destop
+
+
+
+
+
+### Main dashboard and search function
+<div style="display: flex; flex-direction: column; align: center; " >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/7d59401f-b7d6-43db-aedf-818b8ca8993b"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/09cf19c4-2fe6-4598-9c1e-53f5767a25ab"  width="auto" height="auto"   >
+</div>
+
+-----------------------
+
+
+
+###  Item info
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/3da2e7c1-675a-4166-8ed9-8a0562d240a8"  width="auto" height="auto"   >
+<div style="display: flex; flex-direction: column; align: center; " >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/1e65f869-ac38-4d44-880e-52747d9d18e8"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/1e34f667-db50-495f-a787-fccf5e34974f"  width="auto" height="auto"   >
+
+
+</div>
+-----------------------
+
+
+
+
+### Add items
+<div style="display: flex; flex-direction: column; align: center; " >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/685a0821-1521-4414-9d16-d36854334e25"  width="auto" height="auto"   >
+
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/e1072310-302c-4a74-be35-920aaa79521f"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/1d038c47-b03a-42f2-b40a-8639fbc02a4e"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/e1072310-302c-4a74-be35-920aaa79521f"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/e29156c8-0b96-4713-aa5e-598a00b82692"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/bc536596-9931-4775-9d30-3fd2651557e0"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/6c6af0ab-d872-4441-894a-22a6359f5615"  width="auto" height="auto"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/35a8a94c-5dc7-4ab8-b9ce-d28e21d2dfcb"  width="auto" height="auto"   >
+with no temple:
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/bc1f3112-054c-4ad3-a1ee-24abb1ebb603"  width="auto" height="auto"   >
+
+</div>
