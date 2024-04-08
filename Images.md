@@ -59,3 +59,15 @@
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/539a23dd-b6bc-4670-af99-99a3643c8950" width="400px" height="100%"   >
 <img src="https://github.com/OptiCorp/inventory-app/assets/112854862/3ef4d534-3110-45bc-a66f-831df61c52bf" width="400px" height="100%"   >
 </div>
+
+
+### Admin
+ <img align="left" src="https://github.com/OptiCorp/inventory-app/assets/112854862/e8a80bac-565f-4976-8085-7c0f0316408f"  width="auto" height="auto"   >
+<div style="display: flex; flex-direction: row; align: center; " >
+
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/7d8559d6-6eda-4263-a7b3-a800e5317fb6" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/99e37e52-5282-49a7-98f3-80cbb548eb9f" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/6ee347f4-0a69-4826-9cb4-5904395e0170" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/bb4f8195-8f46-44c3-a47b-44492bbbf78c" width="400px" height="100%"   >
+<img src="https://github.com/OptiCorp/inventory-app/assets/112854862/b43a5424-96c3-4559-bfa4-a406a6f13394" width="400px" height="100%"   >
+</div>
